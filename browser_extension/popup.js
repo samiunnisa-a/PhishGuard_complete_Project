@@ -1,0 +1,2 @@
+function load(){chrome.storage.local.get(["scanned","blocked"],x=>{document.getElementById("scanned").textContent=x.scanned||0;document.getElementById("blocked").textContent=x.blocked||0})}
+document.getElementById("reset").onclick=()=>{chrome.storage.local.set({scanned:0,blocked:0},load)};load();

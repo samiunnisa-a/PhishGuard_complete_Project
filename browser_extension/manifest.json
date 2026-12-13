@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "PhishGuard Navigation Shield",
+  "version": "1.0.0",
+  "description": "AI/ML phishing URL protection connected to a local Flask security server.",
+  "permissions": ["tabs","storage","webNavigation"],
+  "host_permissions": ["http://127.0.0.1:5000/*","http://localhost:5000/*","<all_urls>"],
+  "background": {"service_worker":"background.js"},
+  "action": {"default_title":"PhishGuard","default_popup":"popup.html"},
+  "web_accessible_resources": [{"resources":["blocked.html"],"matches":["<all_urls>"]}]
+}
